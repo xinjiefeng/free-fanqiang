@@ -5,42 +5,42 @@ mode: rule
 log-level: info
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887501
+  name: shadowsocks-2072887539
   password: '123456'
   port: 5555
-  server: 8.216.18.167
+  server: 8.216.9.154
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887498
+  name: shadowsocks-2072887502
   password: '123456'
   port: 5555
-  server: 8.209.249.205
+  server: 8.216.9.151
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887557
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2077609027
+  password: JGDTowVz1zQjcA3II5u6mA
+  port: 1081
+  server: jp.sth-outline.giize.com
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: vless-2071499544
+  name: vless-2041509452
   network: ws
   port: 443
   reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  server: 172.237.27.143
+    public-key: wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk
+    short-id: e5b03494
+  server: 139.162.91.224
   servername: itunes.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-- client-fingerprint: chrome
+  uuid: ff3038b1-a2f5-428f-89cd-5d5e4efba8e7
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: vless-2056837088
+  name: vless-2074160617
   network: tcp
   port: 443
   reality-opts:
@@ -54,16 +54,16 @@ proxies:
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - alterId: 0
   cipher: auto
-  name: vmess-2076121819
+  name: vmess-2075662569
   network: ws
-  port: 8081
-  server: 168.110.63.247
+  port: 8880
+  server: 161.33.20.255
   type: vmess
   udp: true
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  uuid: e0856508-d693-450a-a099-455091dc4f25
 - alterId: 0
   cipher: auto
-  name: vmess-2075662569
+  name: vmess-2062821744
   network: ws
   port: 8880
   server: 161.33.20.255
@@ -78,18 +78,27 @@ proxies:
   sni: a7x2a06a22.boredgamings.xyz
   type: trojan
   udp: true
+- name: trojan-2077392605
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  port: 443
+  server: 12.217.32.106
+  skip-cert-verify: false
+  sni: a7x2a06a22.boredgamings.xyz
+  type: trojan
+  udp: true
 proxy-groups:
 - name: 🚀 手动选择
   type: select
   proxies: &id001
-  - shadowsocks-2072887501
-  - shadowsocks-2072887498
-  - shadowsocks-2072887557
-  - vless-2071499544
-  - vless-2056837088
-  - vmess-2076121819
+  - shadowsocks-2072887539
+  - shadowsocks-2072887502
+  - shadowsocks-2077609027
+  - vless-2041509452
+  - vless-2074160617
   - vmess-2075662569
+  - vmess-2062821744
   - trojan-2077654497
+  - trojan-2077392605
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
