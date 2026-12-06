@@ -4,41 +4,35 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887501
-  password: '123456'
-  port: 5555
-  server: 8.216.18.167
+- cipher: aes-128-gcm
+  name: shadowsocks-2014574605
+  password: Bwlqh7GcFB
+  port: 53758
+  server: 168.138.205.100
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887495
+  name: shadowsocks-2072887510
   password: '123456'
   port: 5555
-  server: 8.216.9.15
+  server: 8.216.18.173
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887566
+  name: shadowsocks-2072887536
   password: '123456'
   port: 5555
-  server: 47.91.15.175
+  server: 8.216.8.0
   type: ss
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2074160617
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
+- name: trojan-2105178604
+  password: 2229a0db-0fc1-4523-bc85-94c1c8dd3b83
+  port: 16706
+  server: 218.102.165.5
+  skip-cert-verify: true
+  sni: hk05-z.ylxblkyndjj.sbs
+  type: trojan
   udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: vless-2021093404
@@ -53,9 +47,23 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2074160617
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - alterId: 0
   cipher: auto
-  name: vmess-2076121819
+  name: vmess-2097454237
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -64,51 +72,43 @@ proxies:
   uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
 - alterId: 0
   cipher: auto
-  name: vmess-2075662569
+  name: vmess-2075662561
   network: ws
   port: 8880
   server: 161.33.20.255
   type: vmess
   udp: true
   uuid: e0856508-d693-450a-a099-455091dc4f25
-- name: trojan-2097575682
-  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
-  port: 9443
-  server: jpk.wentibuxiaobuda.xyz
-  skip-cert-verify: false
-  sni: ''
+- name: trojan-2105178612
+  password: 2229a0db-0fc1-4523-bc85-94c1c8dd3b83
+  port: 27969
+  server: 218.102.165.5
+  skip-cert-verify: true
+  sni: hk02-z.ylxblkyndjj.sbs
   type: trojan
   udp: true
-- name: trojan-2090550563
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
+- name: trojan-2111541700
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
   skip-cert-verify: true
-  sni: 173.234.15.84
-  type: trojan
-  udp: true
-- name: trojan-2091505485
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  skip-cert-verify: true
-  sni: 173.234.15.84
+  sni: hkk-2-8hhh.ccc3cosmo.top
   type: trojan
   udp: true
 proxy-groups:
 - name: 🚀 手动选择
   type: select
   proxies: &id001
-  - shadowsocks-2072887501
-  - shadowsocks-2072887495
-  - shadowsocks-2072887566
-  - vless-2074160617
+  - shadowsocks-2014574605
+  - shadowsocks-2072887510
+  - shadowsocks-2072887536
+  - trojan-2105178604
   - vless-2021093404
-  - vmess-2076121819
-  - vmess-2075662569
-  - trojan-2097575682
-  - trojan-2090550563
-  - trojan-2091505485
+  - vless-2074160617
+  - vmess-2097454237
+  - vmess-2075662561
+  - trojan-2105178612
+  - trojan-2111541700
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
