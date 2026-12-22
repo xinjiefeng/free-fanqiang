@@ -5,33 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-2174909885
+  name: shadowsocks-2178648967
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.209
+  server: 163.8.44.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2189698477
+  name: shadowsocks-2174909742
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 87.229.48.9
+  server: 155.117.215.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2175252705
+  name: shadowsocks-2169848524
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 164.37.216.9
+  server: 141.164.34.105
   type: ss
-  udp: true
-- name: trojan-2152930221
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  skip-cert-verify: false
-  sni: logical-kodiak.otter826.click
-  type: trojan
   udp: true
 - name: trojan-2152878351
   password: UX82473651
@@ -41,17 +33,25 @@ proxies:
   sni: logical-kodiak.otter826.click
   type: trojan
   udp: true
-- name: trojan-2158697903
+- name: trojan-2152772654
   password: UX82473651
   port: 443
   server: logical-kodiak.otter826.click
   skip-cert-verify: true
-  sni: ''
+  sni: logical-kodiak.otter826.click
+  type: trojan
+  udp: true
+- name: trojan-2149463363
+  password: UX82473651
+  port: 443
+  server: 185.14.47.138
+  skip-cert-verify: true
+  sni: peaceful-lamprey.otter826.click
   type: trojan
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2183558602
+  name: vless-2181972866
   network: tcp
   port: 52014
   reality-opts:
@@ -63,15 +63,15 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2181581207
+  name: vless-2183558657
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.16
+  server: 82.47.148.34
   servername: cloudflare.com
   tls: true
   type: vless
@@ -79,7 +79,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: vmess-2184830628
+  name: vmess-2193757722
   network: tcp
   port: 1270
   server: 82.47.148.8
@@ -91,10 +91,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2184830604
+  name: vmess-2180844265
   network: tcp
-  port: 1270
-  server: 82.47.148.17
+  port: 11371
+  server: 82.47.148.33
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -105,16 +105,16 @@ proxy-groups:
 - name: 🚀 手动选择
   type: select
   proxies: &id001
-  - shadowsocks-2174909885
-  - shadowsocks-2189698477
-  - shadowsocks-2175252705
-  - trojan-2152930221
+  - shadowsocks-2178648967
+  - shadowsocks-2174909742
+  - shadowsocks-2169848524
   - trojan-2152878351
-  - trojan-2158697903
-  - vless-2183558602
-  - vless-2181581207
-  - vmess-2184830628
-  - vmess-2184830604
+  - trojan-2152772654
+  - trojan-2149463363
+  - vless-2181972866
+  - vless-2183558657
+  - vmess-2193757722
+  - vmess-2180844265
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
