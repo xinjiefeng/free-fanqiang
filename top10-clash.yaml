@@ -5,29 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - cipher: aes-256-gcm
-  name: shadowsocks-2212404475
+  name: shadowsocks-2175252826
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.47.148.18
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2236683079
-  password: rTAXUE1Txj2TDUAV6OCwWw
-  port: 1081
-  server: 104.105.137.70
+  server: 141.164.37.134
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2213886448
+  name: shadowsocks-2205943007
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.47.148.9
+  server: 141.164.54.56
   type: ss
   udp: true
-- client-fingerprint: random
+- cipher: aes-256-gcm
+  name: shadowsocks-2189698477
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.229.48.9
+  type: ss
+  udp: true
+- name: trojan-2150855425
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: true
+  sni: faithful-lemming.otter826.click
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: vless-2190421517
+  name: vless-2181972866
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 82.47.148.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2181821056
   network: tcp
   port: 52014
   reality-opts:
@@ -39,52 +61,51 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2117070436
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: e60808a5876b245d
-  server: 38.207.136.179
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
 - alterId: 0
   cipher: auto
-  name: vmess-2063565794
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-- alterId: 0
-  cipher: auto
-  name: vmess-2186051540
+  name: vmess-2182709656
   network: tcp
-  port: 11371
-  server: 82.47.148.6
+  port: 1270
+  server: 82.47.148.17
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2181917151
+  network: tcp
+  port: 1270
+  server: 163.8.44.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: trojan-2213549175
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  port: 9444
+  server: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+  sni: ''
+  type: trojan
+  udp: true
 proxy-groups:
 - name: 🚀 手动选择
   type: select
   proxies: &id001
-  - shadowsocks-2212404475
-  - shadowsocks-2236683079
-  - shadowsocks-2213886448
-  - vless-2190421517
-  - vless-2117070436
-  - vmess-2063565794
-  - vmess-2186051540
+  - shadowsocks-2175252826
+  - shadowsocks-2205943007
+  - shadowsocks-2189698477
+  - trojan-2150855425
+  - vless-2181972866
+  - vless-2181821056
+  - vmess-2182709656
+  - vmess-2181917151
+  - trojan-2213549175
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
